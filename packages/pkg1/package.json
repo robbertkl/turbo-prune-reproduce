@@ -1,0 +1,7 @@
+{
+  "name": "pkg1",
+  "private": true,
+  "dependencies": {
+    "@mdxeditor/editor": "3.50.0"
+  }
+}

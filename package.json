@@ -1,0 +1,17 @@
+{
+  "name": "test",
+  "private": true,
+  "scripts": {
+    "test": "turbo prune pkg1 --docker"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "npm@10.9.4",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "2.8.14-canary.3"
+  }
+}
